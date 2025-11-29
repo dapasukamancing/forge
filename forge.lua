@@ -345,7 +345,7 @@ function Task()
 					end
 				end
 
-				script_key = cleaned_key
+				script_key = "1"
 
 				local function ToTime(seconds)
 					local days = math.floor(seconds / 86400)
