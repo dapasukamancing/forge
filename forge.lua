@@ -295,7 +295,7 @@ function Task()
 				return
 			end
 
-			local cleaned_key = v1.convert(key):gsub("%s", "")
+			local cleaned_key = "1"
 
 			if not string.match(cleaned_key, "^[A-Za-z]+$") or #cleaned_key ~= 32 then
 				DeleteFile("solixhub/key.txt")
